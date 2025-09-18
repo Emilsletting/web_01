@@ -1,0 +1,137 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/******************font****************/
+.story-script-regular {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.meow-script-regular {
+  font-family: "Meow Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*******************Tekstformat***************/
+h1 {
+  font-family: "Meow Script", cursive;
+  font-size: 3rem;
+}
+
+h2 {
+  font-family: "Meow Script", cursive;
+}
+
+p {
+  font-family: "Story Script", sans-serif;
+  font-size: 2rem;
+}
+
+ul {
+  font-family: "Story Script", sans-serif;
+  font-size: large;
+}
+
+footer {
+  font-family: "Meow Script";
+}
+
+/*****************billeder*************/
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/**************syle*************/
+p {
+  margin-block: 0.8rem;
+}
+p {
+  font-size: 1.2rem;
+}
+ul {
+  padding-left: 4rem;
+}
+
+/**************andet************/
+main {
+  padding: 13px;
+}
+body {
+  background-color: rgb(244, 205, 232);
+}
+
+/**************tekstombygning*************/
+@media (min-width: 700px) {
+  h1 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+    font-size: 1.5rem;
+  }
+  h2 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+}
+
+dl {
+  font-family: "Story Script", sans-serif;
+  font-size: 1rem;
+}
+
+/************menu**************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: relative;
+  top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(229, 189, 254);
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.075);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 50px;
+  padding: 0px;
+}
+
+.menu li {
+  margin-right: 2px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 5px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ee20dd;
+}
